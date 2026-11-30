@@ -20221,15 +20221,15 @@
       "revision": 1388503445,
       "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Liverpool%20F.C.&oldid=1388503445",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-11-29T12:00:12.053Z"
+      "checkedAt": "2026-11-30T13:46:33.284Z"
     },
     "season:2026–27": {
       "title": "2026–27 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season",
-      "revision": 1388436604,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2026%E2%80%9327%20Liverpool%20F.C.%20season&oldid=1388436604",
+      "revision": 1388797678,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2026%E2%80%9327%20Liverpool%20F.C.%20season&oldid=1388797678",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-11-29T12:00:12.053Z"
+      "checkedAt": "2026-11-30T13:46:33.284Z"
     },
     "season:2025–26": {
       "title": "2025–26 Liverpool F.C. season",
@@ -20237,7 +20237,7 @@
       "revision": 1388513793,
       "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2025%E2%80%9326%20Liverpool%20F.C.%20season&oldid=1388513793",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-11-29T12:00:12.053Z"
+      "checkedAt": "2026-11-30T13:46:33.284Z"
     },
     "season:2024–25": {
       "title": "2024–25 Liverpool F.C. season",
@@ -21170,26 +21170,26 @@
     "season:1907–08": {
       "title": "1907–08 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/1907%E2%80%9308_Liverpool_F.C._season",
-      "revision": 1327277484,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1907%E2%80%9308%20Liverpool%20F.C.%20season&oldid=1327277484",
+      "revision": 1388505312,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1907%E2%80%9308%20Liverpool%20F.C.%20season&oldid=1388505312",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-10-18T14:43:09.962Z"
+      "checkedAt": "2026-11-30T13:46:33.284Z"
     },
     "season:1906–07": {
       "title": "1906–07 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/1906%E2%80%9307_Liverpool_F.C._season",
-      "revision": 1306468553,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1906%E2%80%9307%20Liverpool%20F.C.%20season&oldid=1306468553",
+      "revision": 1388505309,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1906%E2%80%9307%20Liverpool%20F.C.%20season&oldid=1388505309",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-10-18T14:43:09.962Z"
+      "checkedAt": "2026-11-30T13:46:33.284Z"
     },
     "season:1905–06": {
       "title": "1905–06 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/1905%E2%80%9306_Liverpool_F.C._season",
-      "revision": 1306468540,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1905%E2%80%9306%20Liverpool%20F.C.%20season&oldid=1306468540",
+      "revision": 1388505306,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1905%E2%80%9306%20Liverpool%20F.C.%20season&oldid=1388505306",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-10-18T14:43:09.962Z"
+      "checkedAt": "2026-11-30T13:46:33.284Z"
     },
     "season:1904–05": {
       "title": "1904–05 Liverpool F.C. season",
@@ -24930,12 +24930,12 @@
   },
   "seasonStatus": {
     "2026–27": {
-      "checkedAt": "2026-11-29T12:00:12.053Z",
+      "checkedAt": "2026-11-30T13:46:33.284Z",
       "count": 35,
       "status": "imported"
     },
     "2025–26": {
-      "checkedAt": "2026-11-29T12:00:12.053Z",
+      "checkedAt": "2026-11-30T13:46:33.284Z",
       "count": 43,
       "status": "imported"
     },
@@ -25515,17 +25515,17 @@
       "status": "no transfer tables"
     },
     "1907–08": {
-      "checkedAt": "2026-10-18T14:44:05.962Z",
+      "checkedAt": "2026-11-30T13:46:33.284Z",
       "count": 0,
       "status": "no transfer tables"
     },
     "1906–07": {
-      "checkedAt": "2026-10-18T14:44:05.962Z",
+      "checkedAt": "2026-11-30T13:46:33.284Z",
       "count": 0,
       "status": "no transfer tables"
     },
     "1905–06": {
-      "checkedAt": "2026-10-18T14:44:05.962Z",
+      "checkedAt": "2026-11-30T13:46:33.284Z",
       "count": 0,
       "status": "no transfer tables"
     },
@@ -25606,8 +25606,8 @@
     }
   },
   "squadAsOf": null,
-  "lastChecked": "2026-11-29T12:00:12.053Z",
-  "generatedOn": "2026-11-29",
+  "lastChecked": "2026-11-30T13:46:33.284Z",
+  "generatedOn": "2026-11-30",
   "refreshWarnings": [],
   "license": {
     "data": "CC-BY-SA-4.0",
