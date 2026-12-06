@@ -3772,7 +3772,7 @@
       "birthSourceId": "birth:wiki:Roberto_Firmino"
     },
     {
-      "id": "69d763122019fb2214ac",
+      "id": "dce60c3f510db1b5f10c",
       "name": "Fidel O'Rourke",
       "playerId": "unlinked:f63fb1d1ae02d41d1eec",
       "playerUrl": "",
@@ -3782,7 +3782,7 @@
       "dateLabel": "31 January 2023",
       "position": "FW",
       "direction": "Out",
-      "club": "Halifax Town",
+      "club": "FC Halifax Town",
       "type": "Loan",
       "group": "Unspecified",
       "fee": "None",
@@ -20221,15 +20221,15 @@
       "revision": 1389312402,
       "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Liverpool%20F.C.&oldid=1389312402",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-12-05T12:01:49.749Z"
+      "checkedAt": "2026-12-06T11:59:00.549Z"
     },
     "season:2026–27": {
       "title": "2026–27 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season",
-      "revision": 1389678680,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2026%E2%80%9327%20Liverpool%20F.C.%20season&oldid=1389678680",
+      "revision": 1389850425,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2026%E2%80%9327%20Liverpool%20F.C.%20season&oldid=1389850425",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-12-05T12:01:49.749Z"
+      "checkedAt": "2026-12-06T11:59:00.549Z"
     },
     "season:2025–26": {
       "title": "2025–26 Liverpool F.C. season",
@@ -20237,7 +20237,7 @@
       "revision": 1389664209,
       "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2025%E2%80%9326%20Liverpool%20F.C.%20season&oldid=1389664209",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-12-05T12:01:49.749Z"
+      "checkedAt": "2026-12-06T11:59:00.549Z"
     },
     "season:2024–25": {
       "title": "2024–25 Liverpool F.C. season",
@@ -20258,26 +20258,26 @@
     "season:2022–23": {
       "title": "2022–23 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Liverpool_F.C._season",
-      "revision": 1380863872,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2022%E2%80%9323%20Liverpool%20F.C.%20season&oldid=1380863872",
+      "revision": 1388491133,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2022%E2%80%9323%20Liverpool%20F.C.%20season&oldid=1388491133",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-10-22T08:40:00.870Z"
+      "checkedAt": "2026-12-06T11:59:00.549Z"
     },
     "season:2021–22": {
       "title": "2021–22 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/2021%E2%80%9322_Liverpool_F.C._season",
-      "revision": 1376279936,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2021%E2%80%9322%20Liverpool%20F.C.%20season&oldid=1376279936",
+      "revision": 1388484671,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2021%E2%80%9322%20Liverpool%20F.C.%20season&oldid=1388484671",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-10-23T08:35:39.117Z"
+      "checkedAt": "2026-12-06T11:59:00.549Z"
     },
     "season:2020–21": {
       "title": "2020–21 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/2020%E2%80%9321_Liverpool_F.C._season",
-      "revision": 1373714333,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2020%E2%80%9321%20Liverpool%20F.C.%20season&oldid=1373714333",
+      "revision": 1388475174,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2020%E2%80%9321%20Liverpool%20F.C.%20season&oldid=1388475174",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-10-23T08:35:39.117Z"
+      "checkedAt": "2026-12-06T11:59:00.549Z"
     },
     "season:2019–20": {
       "title": "2019–20 Liverpool F.C. season",
@@ -24930,12 +24930,12 @@
   },
   "seasonStatus": {
     "2026–27": {
-      "checkedAt": "2026-12-05T12:01:49.749Z",
+      "checkedAt": "2026-12-06T11:59:00.549Z",
       "count": 35,
       "status": "imported"
     },
     "2025–26": {
-      "checkedAt": "2026-12-05T12:01:49.749Z",
+      "checkedAt": "2026-12-06T11:59:00.549Z",
       "count": 43,
       "status": "imported"
     },
@@ -24950,17 +24950,17 @@
       "status": "imported"
     },
     "2022–23": {
-      "checkedAt": "2026-10-22T08:40:00.870Z",
+      "checkedAt": "2026-12-06T11:59:00.549Z",
       "count": 37,
       "status": "imported"
     },
     "2021–22": {
-      "checkedAt": "2026-10-23T08:35:39.117Z",
+      "checkedAt": "2026-12-06T11:59:00.549Z",
       "count": 26,
       "status": "imported"
     },
     "2020–21": {
-      "checkedAt": "2026-10-23T08:35:39.117Z",
+      "checkedAt": "2026-12-06T11:59:00.549Z",
       "count": 30,
       "status": "imported"
     },
@@ -25606,8 +25606,8 @@
     }
   },
   "squadAsOf": null,
-  "lastChecked": "2026-12-05T12:01:49.749Z",
-  "generatedOn": "2026-12-05",
+  "lastChecked": "2026-12-06T11:59:00.549Z",
+  "generatedOn": "2026-12-06",
   "refreshWarnings": [],
   "license": {
     "data": "CC-BY-SA-4.0",
