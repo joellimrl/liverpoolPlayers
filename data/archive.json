@@ -20218,10 +20218,10 @@
     "squad": {
       "title": "Liverpool F.C.",
       "url": "https://en.wikipedia.org/wiki/Liverpool_F.C.",
-      "revision": 1389312402,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Liverpool%20F.C.&oldid=1389312402",
+      "revision": 1389958850,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Liverpool%20F.C.&oldid=1389958850",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-12-06T11:59:00.549Z"
+      "checkedAt": "2026-12-07T13:33:30.046Z"
     },
     "season:2026–27": {
       "title": "2026–27 Liverpool F.C. season",
@@ -20229,7 +20229,7 @@
       "revision": 1389850425,
       "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2026%E2%80%9327%20Liverpool%20F.C.%20season&oldid=1389850425",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-12-06T11:59:00.549Z"
+      "checkedAt": "2026-12-07T13:33:30.046Z"
     },
     "season:2025–26": {
       "title": "2025–26 Liverpool F.C. season",
@@ -20237,7 +20237,7 @@
       "revision": 1389664209,
       "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2025%E2%80%9326%20Liverpool%20F.C.%20season&oldid=1389664209",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-12-06T11:59:00.549Z"
+      "checkedAt": "2026-12-07T13:33:30.046Z"
     },
     "season:2024–25": {
       "title": "2024–25 Liverpool F.C. season",
@@ -20282,26 +20282,26 @@
     "season:2019–20": {
       "title": "2019–20 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/2019%E2%80%9320_Liverpool_F.C._season",
-      "revision": 1374509598,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2019%E2%80%9320%20Liverpool%20F.C.%20season&oldid=1374509598",
+      "revision": 1388469443,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2019%E2%80%9320%20Liverpool%20F.C.%20season&oldid=1388469443",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-10-23T08:35:39.117Z"
+      "checkedAt": "2026-12-07T13:33:30.046Z"
     },
     "season:2018–19": {
       "title": "2018–19 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Liverpool_F.C._season",
-      "revision": 1380504317,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2018%E2%80%9319%20Liverpool%20F.C.%20season&oldid=1380504317",
+      "revision": 1388460644,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2018%E2%80%9319%20Liverpool%20F.C.%20season&oldid=1388460644",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-10-24T08:10:23.155Z"
+      "checkedAt": "2026-12-07T13:33:30.046Z"
     },
     "season:2017–18": {
       "title": "2017–18 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/2017%E2%80%9318_Liverpool_F.C._season",
-      "revision": 1372797101,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2017%E2%80%9318%20Liverpool%20F.C.%20season&oldid=1372797101",
+      "revision": 1388445760,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2017%E2%80%9318%20Liverpool%20F.C.%20season&oldid=1388445760",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-10-24T08:10:23.155Z"
+      "checkedAt": "2026-12-07T13:33:30.046Z"
     },
     "season:2016–17": {
       "title": "2016–17 Liverpool F.C. season",
@@ -24930,12 +24930,12 @@
   },
   "seasonStatus": {
     "2026–27": {
-      "checkedAt": "2026-12-06T11:59:00.549Z",
+      "checkedAt": "2026-12-07T13:33:30.046Z",
       "count": 35,
       "status": "imported"
     },
     "2025–26": {
-      "checkedAt": "2026-12-06T11:59:00.549Z",
+      "checkedAt": "2026-12-07T13:33:30.046Z",
       "count": 43,
       "status": "imported"
     },
@@ -24965,17 +24965,17 @@
       "status": "imported"
     },
     "2019–20": {
-      "checkedAt": "2026-10-23T08:35:39.117Z",
+      "checkedAt": "2026-12-07T13:33:30.046Z",
       "count": 28,
       "status": "imported"
     },
     "2018–19": {
-      "checkedAt": "2026-10-24T08:10:23.155Z",
+      "checkedAt": "2026-12-07T13:33:30.046Z",
       "count": 29,
       "status": "imported"
     },
     "2017–18": {
-      "checkedAt": "2026-10-24T08:10:23.155Z",
+      "checkedAt": "2026-12-07T13:33:30.046Z",
       "count": 25,
       "status": "imported"
     },
@@ -25606,8 +25606,8 @@
     }
   },
   "squadAsOf": null,
-  "lastChecked": "2026-12-06T11:59:00.549Z",
-  "generatedOn": "2026-12-06",
+  "lastChecked": "2026-12-07T13:33:30.046Z",
+  "generatedOn": "2026-12-07",
   "refreshWarnings": [],
   "license": {
     "data": "CC-BY-SA-4.0",
