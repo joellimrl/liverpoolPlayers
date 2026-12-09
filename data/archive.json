@@ -20221,7 +20221,7 @@
       "revision": 1390131302,
       "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Liverpool%20F.C.&oldid=1390131302",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-12-08T14:30:55.258Z"
+      "checkedAt": "2026-12-09T16:49:59.552Z"
     },
     "season:2026–27": {
       "title": "2026–27 Liverpool F.C. season",
@@ -20229,7 +20229,7 @@
       "revision": 1390174702,
       "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2026%E2%80%9327%20Liverpool%20F.C.%20season&oldid=1390174702",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-12-08T14:30:55.258Z"
+      "checkedAt": "2026-12-09T16:49:59.552Z"
     },
     "season:2025–26": {
       "title": "2025–26 Liverpool F.C. season",
@@ -20237,7 +20237,7 @@
       "revision": 1389664209,
       "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2025%E2%80%9326%20Liverpool%20F.C.%20season&oldid=1389664209",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-12-08T14:30:55.258Z"
+      "checkedAt": "2026-12-09T16:49:59.552Z"
     },
     "season:2024–25": {
       "title": "2024–25 Liverpool F.C. season",
@@ -20330,26 +20330,26 @@
     "season:2013–14": {
       "title": "2013–14 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/2013%E2%80%9314_Liverpool_F.C._season",
-      "revision": 1381140399,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2013%E2%80%9314%20Liverpool%20F.C.%20season&oldid=1381140399",
+      "revision": 1388293783,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2013%E2%80%9314%20Liverpool%20F.C.%20season&oldid=1388293783",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-10-25T08:28:22.233Z"
+      "checkedAt": "2026-12-09T16:49:59.552Z"
     },
     "season:2012–13": {
       "title": "2012–13 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/2012%E2%80%9313_Liverpool_F.C._season",
-      "revision": 1380743519,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2012%E2%80%9313%20Liverpool%20F.C.%20season&oldid=1380743519",
+      "revision": 1388285071,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2012%E2%80%9313%20Liverpool%20F.C.%20season&oldid=1388285071",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-10-26T08:59:42.991Z"
+      "checkedAt": "2026-12-09T16:49:59.552Z"
     },
     "season:2011–12": {
       "title": "2011–12 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/2011%E2%80%9312_Liverpool_F.C._season",
-      "revision": 1376400521,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2011%E2%80%9312%20Liverpool%20F.C.%20season&oldid=1376400521",
+      "revision": 1388269443,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2011%E2%80%9312%20Liverpool%20F.C.%20season&oldid=1388269443",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-10-26T08:59:42.991Z"
+      "checkedAt": "2026-12-09T16:49:59.552Z"
     },
     "season:2010–11": {
       "title": "2010–11 Liverpool F.C. season",
@@ -24930,12 +24930,12 @@
   },
   "seasonStatus": {
     "2026–27": {
-      "checkedAt": "2026-12-08T14:30:55.258Z",
+      "checkedAt": "2026-12-09T16:49:59.552Z",
       "count": 35,
       "status": "imported"
     },
     "2025–26": {
-      "checkedAt": "2026-12-08T14:30:55.258Z",
+      "checkedAt": "2026-12-09T16:49:59.552Z",
       "count": 43,
       "status": "imported"
     },
@@ -24995,17 +24995,17 @@
       "status": "imported"
     },
     "2013–14": {
-      "checkedAt": "2026-10-25T08:28:22.233Z",
+      "checkedAt": "2026-12-09T16:49:59.552Z",
       "count": 32,
       "status": "imported"
     },
     "2012–13": {
-      "checkedAt": "2026-10-26T08:59:42.991Z",
+      "checkedAt": "2026-12-09T16:49:59.552Z",
       "count": 31,
       "status": "imported"
     },
     "2011–12": {
-      "checkedAt": "2026-10-26T08:59:42.991Z",
+      "checkedAt": "2026-12-09T16:49:59.552Z",
       "count": 48,
       "status": "imported"
     },
@@ -25606,8 +25606,8 @@
     }
   },
   "squadAsOf": null,
-  "lastChecked": "2026-12-08T14:30:55.258Z",
-  "generatedOn": "2026-12-08",
+  "lastChecked": "2026-12-09T16:49:59.552Z",
+  "generatedOn": "2026-12-09",
   "refreshWarnings": [],
   "license": {
     "data": "CC-BY-SA-4.0",
