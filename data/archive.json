@@ -20218,18 +20218,18 @@
     "squad": {
       "title": "Liverpool F.C.",
       "url": "https://en.wikipedia.org/wiki/Liverpool_F.C.",
-      "revision": 1390131302,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Liverpool%20F.C.&oldid=1390131302",
+      "revision": 1391098093,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Liverpool%20F.C.&oldid=1391098093",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-12-11T19:40:25.548Z"
+      "checkedAt": "2026-12-12T18:19:37.436Z"
     },
     "season:2026–27": {
       "title": "2026–27 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season",
-      "revision": 1390944259,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2026%E2%80%9327%20Liverpool%20F.C.%20season&oldid=1390944259",
+      "revision": 1391154050,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2026%E2%80%9327%20Liverpool%20F.C.%20season&oldid=1391154050",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-12-11T19:40:25.548Z"
+      "checkedAt": "2026-12-12T18:19:37.436Z"
     },
     "season:2025–26": {
       "title": "2025–26 Liverpool F.C. season",
@@ -20237,7 +20237,7 @@
       "revision": 1390783659,
       "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2025%E2%80%9326%20Liverpool%20F.C.%20season&oldid=1390783659",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-12-11T19:40:25.548Z"
+      "checkedAt": "2026-12-12T18:19:37.436Z"
     },
     "season:2024–25": {
       "title": "2024–25 Liverpool F.C. season",
@@ -20402,26 +20402,26 @@
     "season:2004–05": {
       "title": "2004–05 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/2004%E2%80%9305_Liverpool_F.C._season",
-      "revision": 1362419141,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2004%E2%80%9305%20Liverpool%20F.C.%20season&oldid=1362419141",
+      "revision": 1388246584,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2004%E2%80%9305%20Liverpool%20F.C.%20season&oldid=1388246584",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-10-28T09:43:08.797Z"
+      "checkedAt": "2026-12-12T18:19:37.436Z"
     },
     "season:2003–04": {
       "title": "2003–04 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/2003%E2%80%9304_Liverpool_F.C._season",
-      "revision": 1347441096,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2003%E2%80%9304%20Liverpool%20F.C.%20season&oldid=1347441096",
+      "revision": 1388254195,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2003%E2%80%9304%20Liverpool%20F.C.%20season&oldid=1388254195",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-10-29T10:01:38.150Z"
+      "checkedAt": "2026-12-12T18:19:37.436Z"
     },
     "season:2002–03": {
       "title": "2002–03 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/2002%E2%80%9303_Liverpool_F.C._season",
-      "revision": 1347106213,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2002%E2%80%9303%20Liverpool%20F.C.%20season&oldid=1347106213",
+      "revision": 1388248195,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2002%E2%80%9303%20Liverpool%20F.C.%20season&oldid=1388248195",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-10-29T10:01:38.150Z"
+      "checkedAt": "2026-12-12T18:19:37.436Z"
     },
     "season:2001–02": {
       "title": "2001–02 Liverpool F.C. season",
@@ -24930,12 +24930,12 @@
   },
   "seasonStatus": {
     "2026–27": {
-      "checkedAt": "2026-12-11T19:40:25.548Z",
+      "checkedAt": "2026-12-12T18:19:37.436Z",
       "count": 35,
       "status": "imported"
     },
     "2025–26": {
-      "checkedAt": "2026-12-11T19:40:25.548Z",
+      "checkedAt": "2026-12-12T18:19:37.436Z",
       "count": 43,
       "status": "imported"
     },
@@ -25035,17 +25035,17 @@
       "status": "imported"
     },
     "2004–05": {
-      "checkedAt": "2026-10-28T09:43:08.797Z",
+      "checkedAt": "2026-12-12T18:19:37.436Z",
       "count": 12,
       "status": "imported"
     },
     "2003–04": {
-      "checkedAt": "2026-10-29T10:01:38.150Z",
+      "checkedAt": "2026-12-12T18:19:37.436Z",
       "count": 13,
       "status": "imported"
     },
     "2002–03": {
-      "checkedAt": "2026-10-29T10:01:38.150Z",
+      "checkedAt": "2026-12-12T18:19:37.436Z",
       "count": 9,
       "status": "imported"
     },
@@ -25606,8 +25606,8 @@
     }
   },
   "squadAsOf": null,
-  "lastChecked": "2026-12-11T19:40:25.548Z",
-  "generatedOn": "2026-12-11",
+  "lastChecked": "2026-12-12T18:19:37.436Z",
+  "generatedOn": "2026-12-12",
   "refreshWarnings": [],
   "license": {
     "data": "CC-BY-SA-4.0",
