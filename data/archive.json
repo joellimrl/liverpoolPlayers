@@ -20221,7 +20221,7 @@
       "revision": 1391706838,
       "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Liverpool%20F.C.&oldid=1391706838",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-12-15T23:13:01.622Z"
+      "checkedAt": "2026-12-16T14:27:30.146Z"
     },
     "season:2026–27": {
       "title": "2026–27 Liverpool F.C. season",
@@ -20229,7 +20229,7 @@
       "revision": 1391629472,
       "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2026%E2%80%9327%20Liverpool%20F.C.%20season&oldid=1391629472",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-12-15T23:13:01.622Z"
+      "checkedAt": "2026-12-16T14:27:30.146Z"
     },
     "season:2025–26": {
       "title": "2025–26 Liverpool F.C. season",
@@ -20237,7 +20237,7 @@
       "revision": 1390783659,
       "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2025%E2%80%9326%20Liverpool%20F.C.%20season&oldid=1390783659",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-12-15T23:13:01.622Z"
+      "checkedAt": "2026-12-16T14:27:30.146Z"
     },
     "season:2024–25": {
       "title": "2024–25 Liverpool F.C. season",
@@ -20490,26 +20490,26 @@
     "season:1992–93": {
       "title": "1992–93 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/1992%E2%80%9393_Liverpool_F.C._season",
-      "revision": 1354427539,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1992%E2%80%9393%20Liverpool%20F.C.%20season&oldid=1354427539",
+      "revision": 1388248282,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1992%E2%80%9393%20Liverpool%20F.C.%20season&oldid=1388248282",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-11-01T10:30:34.009Z"
+      "checkedAt": "2026-12-16T14:27:30.146Z"
     },
     "season:1991–92": {
       "title": "1991–92 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/1991%E2%80%9392_Liverpool_F.C._season",
-      "revision": 1364097133,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1991%E2%80%9392%20Liverpool%20F.C.%20season&oldid=1364097133",
+      "revision": 1388263270,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1991%E2%80%9392%20Liverpool%20F.C.%20season&oldid=1388263270",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-11-02T11:14:33.042Z"
+      "checkedAt": "2026-12-16T14:27:30.146Z"
     },
     "season:1990–91": {
       "title": "1990–91 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/1990%E2%80%9391_Liverpool_F.C._season",
-      "revision": 1346754776,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1990%E2%80%9391%20Liverpool%20F.C.%20season&oldid=1346754776",
+      "revision": 1388263201,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1990%E2%80%9391%20Liverpool%20F.C.%20season&oldid=1388263201",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-11-02T11:14:33.042Z"
+      "checkedAt": "2026-12-16T14:27:30.146Z"
     },
     "season:1989–90": {
       "title": "1989–90 Liverpool F.C. season",
@@ -24930,12 +24930,12 @@
   },
   "seasonStatus": {
     "2026–27": {
-      "checkedAt": "2026-12-15T23:13:01.622Z",
+      "checkedAt": "2026-12-16T14:27:30.146Z",
       "count": 35,
       "status": "imported"
     },
     "2025–26": {
-      "checkedAt": "2026-12-15T23:13:01.622Z",
+      "checkedAt": "2026-12-16T14:27:30.146Z",
       "count": 43,
       "status": "imported"
     },
@@ -25090,17 +25090,17 @@
       "status": "imported"
     },
     "1992–93": {
-      "checkedAt": "2026-11-01T10:30:34.009Z",
+      "checkedAt": "2026-12-16T14:27:30.146Z",
       "count": 9,
       "status": "imported"
     },
     "1991–92": {
-      "checkedAt": "2026-11-02T11:14:33.042Z",
+      "checkedAt": "2026-12-16T14:27:30.146Z",
       "count": 0,
       "status": "no transfer tables"
     },
     "1990–91": {
-      "checkedAt": "2026-11-02T11:14:33.042Z",
+      "checkedAt": "2026-12-16T14:27:30.146Z",
       "count": 0,
       "status": "no transfer tables"
     },
@@ -25606,8 +25606,8 @@
     }
   },
   "squadAsOf": null,
-  "lastChecked": "2026-12-15T23:13:01.622Z",
-  "generatedOn": "2026-12-15",
+  "lastChecked": "2026-12-16T14:27:30.146Z",
+  "generatedOn": "2026-12-16",
   "refreshWarnings": [],
   "license": {
     "data": "CC-BY-SA-4.0",
