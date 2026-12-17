@@ -20221,15 +20221,15 @@
       "revision": 1391706838,
       "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Liverpool%20F.C.&oldid=1391706838",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-12-16T14:27:30.146Z"
+      "checkedAt": "2026-12-17T09:55:50.604Z"
     },
     "season:2026–27": {
       "title": "2026–27 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season",
-      "revision": 1391629472,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2026%E2%80%9327%20Liverpool%20F.C.%20season&oldid=1391629472",
+      "revision": 1391947310,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2026%E2%80%9327%20Liverpool%20F.C.%20season&oldid=1391947310",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-12-16T14:27:30.146Z"
+      "checkedAt": "2026-12-17T09:55:50.604Z"
     },
     "season:2025–26": {
       "title": "2025–26 Liverpool F.C. season",
@@ -20237,7 +20237,7 @@
       "revision": 1390783659,
       "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2025%E2%80%9326%20Liverpool%20F.C.%20season&oldid=1390783659",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-12-16T14:27:30.146Z"
+      "checkedAt": "2026-12-17T09:55:50.604Z"
     },
     "season:2024–25": {
       "title": "2024–25 Liverpool F.C. season",
@@ -20514,26 +20514,26 @@
     "season:1989–90": {
       "title": "1989–90 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/1989%E2%80%9390_Liverpool_F.C._season",
-      "revision": 1375473372,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1989%E2%80%9390%20Liverpool%20F.C.%20season&oldid=1375473372",
+      "revision": 1388241238,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1989%E2%80%9390%20Liverpool%20F.C.%20season&oldid=1388241238",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-11-02T11:14:33.042Z"
+      "checkedAt": "2026-12-17T09:55:50.604Z"
     },
     "season:1988–89": {
       "title": "1988–89 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/1988%E2%80%9389_Liverpool_F.C._season",
-      "revision": 1375473320,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1988%E2%80%9389%20Liverpool%20F.C.%20season&oldid=1375473320",
+      "revision": 1388249224,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1988%E2%80%9389%20Liverpool%20F.C.%20season&oldid=1388249224",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-11-03T10:56:12.007Z"
+      "checkedAt": "2026-12-17T09:55:50.604Z"
     },
     "season:1987–88": {
       "title": "1987–88 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/1987%E2%80%9388_Liverpool_F.C._season",
-      "revision": 1376060394,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1987%E2%80%9388%20Liverpool%20F.C.%20season&oldid=1376060394",
+      "revision": 1388258426,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1987%E2%80%9388%20Liverpool%20F.C.%20season&oldid=1388258426",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-11-03T10:56:12.007Z"
+      "checkedAt": "2026-12-17T09:55:50.604Z"
     },
     "season:1986–87": {
       "title": "1986–87 Liverpool F.C. season",
@@ -24930,12 +24930,12 @@
   },
   "seasonStatus": {
     "2026–27": {
-      "checkedAt": "2026-12-16T14:27:30.146Z",
+      "checkedAt": "2026-12-17T09:55:50.604Z",
       "count": 35,
       "status": "imported"
     },
     "2025–26": {
-      "checkedAt": "2026-12-16T14:27:30.146Z",
+      "checkedAt": "2026-12-17T09:55:50.604Z",
       "count": 43,
       "status": "imported"
     },
@@ -25105,17 +25105,17 @@
       "status": "no transfer tables"
     },
     "1989–90": {
-      "checkedAt": "2026-11-02T11:14:33.042Z",
+      "checkedAt": "2026-12-17T09:55:50.604Z",
       "count": 5,
       "status": "imported"
     },
     "1988–89": {
-      "checkedAt": "2026-11-03T10:56:12.007Z",
+      "checkedAt": "2026-12-17T09:55:50.604Z",
       "count": 6,
       "status": "imported"
     },
     "1987–88": {
-      "checkedAt": "2026-11-03T10:56:12.007Z",
+      "checkedAt": "2026-12-17T09:55:50.604Z",
       "count": 14,
       "status": "imported"
     },
@@ -25606,8 +25606,8 @@
     }
   },
   "squadAsOf": null,
-  "lastChecked": "2026-12-16T14:27:30.146Z",
-  "generatedOn": "2026-12-16",
+  "lastChecked": "2026-12-17T09:55:50.604Z",
+  "generatedOn": "2026-12-17",
   "refreshWarnings": [],
   "license": {
     "data": "CC-BY-SA-4.0",
