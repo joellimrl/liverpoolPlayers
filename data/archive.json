@@ -492,7 +492,7 @@
       "direction": "In",
       "club": "Saint-Étienne",
       "type": "Transfer",
-      "group": "First team",
+      "group": "Academy",
       "fee": "£4,300,000",
       "feeAmount": 4300000,
       "currency": "GBP",
@@ -20221,15 +20221,15 @@
       "revision": 1392373074,
       "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Liverpool%20F.C.&oldid=1392373074",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-12-30T10:49:20.770Z"
+      "checkedAt": "2026-12-31T11:01:18.436Z"
     },
     "season:2026–27": {
       "title": "2026–27 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season",
-      "revision": 1393845126,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2026%E2%80%9327%20Liverpool%20F.C.%20season&oldid=1393845126",
+      "revision": 1394196350,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2026%E2%80%9327%20Liverpool%20F.C.%20season&oldid=1394196350",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-12-30T10:49:20.770Z"
+      "checkedAt": "2026-12-31T11:01:18.436Z"
     },
     "season:2025–26": {
       "title": "2025–26 Liverpool F.C. season",
@@ -20237,7 +20237,7 @@
       "revision": 1393164635,
       "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2025%E2%80%9326%20Liverpool%20F.C.%20season&oldid=1393164635",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-12-30T10:49:20.770Z"
+      "checkedAt": "2026-12-31T11:01:18.436Z"
     },
     "season:2024–25": {
       "title": "2024–25 Liverpool F.C. season",
@@ -20850,26 +20850,26 @@
     "season:1947–48": {
       "title": "1947–48 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/1947%E2%80%9348_Liverpool_F.C._season",
-      "revision": 1353724542,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1947%E2%80%9348%20Liverpool%20F.C.%20season&oldid=1353724542",
+      "revision": 1388259135,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1947%E2%80%9348%20Liverpool%20F.C.%20season&oldid=1388259135",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-11-16T11:26:10.559Z"
+      "checkedAt": "2026-12-31T11:01:18.436Z"
     },
     "season:1946–47": {
       "title": "1946–47 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/1946%E2%80%9347_Liverpool_F.C._season",
-      "revision": 1353724528,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1946%E2%80%9347%20Liverpool%20F.C.%20season&oldid=1353724528",
+      "revision": 1388258798,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1946%E2%80%9347%20Liverpool%20F.C.%20season&oldid=1388258798",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-11-17T11:56:00.643Z"
+      "checkedAt": "2026-12-31T11:01:18.436Z"
     },
     "season:1945–46": {
       "title": "1945–46 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/1945%E2%80%9346_Liverpool_F.C._season",
-      "revision": 1326740120,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1945%E2%80%9346%20Liverpool%20F.C.%20season&oldid=1326740120",
+      "revision": 1388502437,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1945%E2%80%9346%20Liverpool%20F.C.%20season&oldid=1388502437",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-11-17T11:56:00.643Z"
+      "checkedAt": "2026-12-31T11:01:18.436Z"
     },
     "season:1944–45": {
       "title": "1944–45 Liverpool F.C. season",
@@ -24930,12 +24930,12 @@
   },
   "seasonStatus": {
     "2026–27": {
-      "checkedAt": "2026-12-30T10:49:20.770Z",
+      "checkedAt": "2026-12-31T11:01:18.436Z",
       "count": 35,
       "status": "imported"
     },
     "2025–26": {
-      "checkedAt": "2026-12-30T10:49:20.770Z",
+      "checkedAt": "2026-12-31T11:01:18.436Z",
       "count": 43,
       "status": "imported"
     },
@@ -25315,17 +25315,17 @@
       "status": "no transfer tables"
     },
     "1947–48": {
-      "checkedAt": "2026-11-16T11:26:10.559Z",
+      "checkedAt": "2026-12-31T11:01:18.436Z",
       "count": 0,
       "status": "no transfer tables"
     },
     "1946–47": {
-      "checkedAt": "2026-11-17T11:56:00.643Z",
+      "checkedAt": "2026-12-31T11:01:18.436Z",
       "count": 0,
       "status": "no transfer tables"
     },
     "1945–46": {
-      "checkedAt": "2026-11-17T11:56:00.643Z",
+      "checkedAt": "2026-12-31T11:01:18.436Z",
       "count": 0,
       "status": "no transfer tables"
     },
@@ -25606,8 +25606,8 @@
     }
   },
   "squadAsOf": null,
-  "lastChecked": "2026-12-30T10:49:20.770Z",
-  "generatedOn": "2026-12-30",
+  "lastChecked": "2026-12-31T11:01:18.436Z",
+  "generatedOn": "2026-12-31",
   "refreshWarnings": [],
   "license": {
     "data": "CC-BY-SA-4.0",
