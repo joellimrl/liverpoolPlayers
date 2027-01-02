@@ -20218,18 +20218,18 @@
     "squad": {
       "title": "Liverpool F.C.",
       "url": "https://en.wikipedia.org/wiki/Liverpool_F.C.",
-      "revision": 1392373074,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Liverpool%20F.C.&oldid=1392373074",
+      "revision": 1394462137,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=Liverpool%20F.C.&oldid=1394462137",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2027-01-01T11:10:14.083Z"
+      "checkedAt": "2027-01-02T10:27:57.862Z"
     },
     "season:2026–27": {
       "title": "2026–27 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Liverpool_F.C._season",
-      "revision": 1394239696,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2026%E2%80%9327%20Liverpool%20F.C.%20season&oldid=1394239696",
+      "revision": 1394380377,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2026%E2%80%9327%20Liverpool%20F.C.%20season&oldid=1394380377",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2027-01-01T11:10:14.083Z"
+      "checkedAt": "2027-01-02T10:27:57.862Z"
     },
     "season:2025–26": {
       "title": "2025–26 Liverpool F.C. season",
@@ -20237,7 +20237,7 @@
       "revision": 1393164635,
       "revisionUrl": "https://en.wikipedia.org/w/index.php?title=2025%E2%80%9326%20Liverpool%20F.C.%20season&oldid=1393164635",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2027-01-01T11:10:14.083Z"
+      "checkedAt": "2027-01-02T10:27:57.862Z"
     },
     "season:2024–25": {
       "title": "2024–25 Liverpool F.C. season",
@@ -20898,26 +20898,26 @@
     "season:1941–42": {
       "title": "1941–42 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/1941%E2%80%9342_Liverpool_F.C._season",
-      "revision": 1306468759,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1941%E2%80%9342%20Liverpool%20F.C.%20season&oldid=1306468759",
+      "revision": 1388500785,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1941%E2%80%9342%20Liverpool%20F.C.%20season&oldid=1388500785",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-11-18T11:47:15.742Z"
+      "checkedAt": "2027-01-02T10:27:57.862Z"
     },
     "season:1940–41": {
       "title": "1940–41 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/1940%E2%80%9341_Liverpool_F.C._season",
-      "revision": 1306468752,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1940%E2%80%9341%20Liverpool%20F.C.%20season&oldid=1306468752",
+      "revision": 1388500621,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1940%E2%80%9341%20Liverpool%20F.C.%20season&oldid=1388500621",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-11-19T11:44:05.833Z"
+      "checkedAt": "2027-01-02T10:27:57.862Z"
     },
     "season:1939–40": {
       "title": "1939–40 Liverpool F.C. season",
       "url": "https://en.wikipedia.org/wiki/1939%E2%80%9340_Liverpool_F.C._season",
-      "revision": 1312268316,
-      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1939%E2%80%9340%20Liverpool%20F.C.%20season&oldid=1312268316",
+      "revision": 1388500372,
+      "revisionUrl": "https://en.wikipedia.org/w/index.php?title=1939%E2%80%9340%20Liverpool%20F.C.%20season&oldid=1388500372",
       "license": "CC-BY-SA-4.0",
-      "checkedAt": "2026-11-19T11:44:05.833Z"
+      "checkedAt": "2027-01-02T10:27:57.862Z"
     },
     "season:1938–39": {
       "title": "1938–39 Liverpool F.C. season",
@@ -24930,12 +24930,12 @@
   },
   "seasonStatus": {
     "2026–27": {
-      "checkedAt": "2027-01-01T11:10:14.083Z",
+      "checkedAt": "2027-01-02T10:27:57.862Z",
       "count": 35,
       "status": "imported"
     },
     "2025–26": {
-      "checkedAt": "2027-01-01T11:10:14.083Z",
+      "checkedAt": "2027-01-02T10:27:57.862Z",
       "count": 43,
       "status": "imported"
     },
@@ -25345,17 +25345,17 @@
       "status": "no transfer tables"
     },
     "1941–42": {
-      "checkedAt": "2026-11-18T11:47:15.742Z",
+      "checkedAt": "2027-01-02T10:27:57.862Z",
       "count": 0,
       "status": "no transfer tables"
     },
     "1940–41": {
-      "checkedAt": "2026-11-19T11:44:05.833Z",
+      "checkedAt": "2027-01-02T10:27:57.862Z",
       "count": 0,
       "status": "no transfer tables"
     },
     "1939–40": {
-      "checkedAt": "2026-11-19T11:44:05.833Z",
+      "checkedAt": "2027-01-02T10:27:57.862Z",
       "count": 0,
       "status": "no transfer tables"
     },
@@ -25606,8 +25606,8 @@
     }
   },
   "squadAsOf": null,
-  "lastChecked": "2027-01-01T11:10:14.083Z",
-  "generatedOn": "2027-01-01",
+  "lastChecked": "2027-01-02T10:27:57.862Z",
+  "generatedOn": "2027-01-02",
   "refreshWarnings": [],
   "license": {
     "data": "CC-BY-SA-4.0",
